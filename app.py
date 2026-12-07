@@ -8,8 +8,8 @@ app = Flask(__name__, template_folder="frontend", static_folder="frontend", stat
 app.config['MAX_CONTENT_LENGTH'] = 5 * 1024 * 1024
 
 
+model = tf.keras.models.load_model("cat_dog_model.keras")
 
-model= tf.keras.models.load_model("model/cat_dog_model.keras")
 
 @app.route('/')
 def home():
